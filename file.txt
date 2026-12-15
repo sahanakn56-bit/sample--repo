@@ -1,0 +1,2 @@
+starting git now
+welcome to git
